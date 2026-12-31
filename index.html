@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IJ컴퍼니 | 문의 오는 웹사이트</title>
+<meta name="description" content="현장 출신 사장님이 만드는 문의 오는 웹사이트. 웹사이트 제작, 네이버 플레이스, 블로그 운영. 대구·경북 자영업 사장님과 함께합니다.">
+<style>
+:root{--navy:#0a1220;--panel:#111c30;--amber:#e8b04b;--fg:#f4f6fa;--mut:#a9b4c6;--line:#26354f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;background:var(--navy);color:var(--fg);line-height:1.65;font-size:18px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(10,18,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+.logo{font-weight:800;font-size:22px}.logo span{color:var(--amber)}
+nav a{color:var(--mut);text-decoration:none;margin-left:20px;font-size:16px}
+.hero{padding:96px 0 80px;background:radial-gradient(900px 480px at 80% -10%,rgba(232,176,75,.22),transparent 60%),radial-gradient(700px 420px at 0% 110%,rgba(48,84,150,.35),transparent 60%)}
+.kicker{color:var(--amber);font-weight:700;letter-spacing:.04em;margin-bottom:18px}
+h1{font-size:clamp(38px,6vw,62px);line-height:1.22;font-weight:800}
+h1 .hl{color:var(--amber)}
+.lead{color:var(--mut);font-size:21px;margin:26px 0 38px;max-width:680px}
+.btn{display:inline-block;background:var(--amber);color:#14100a;font-weight:800;padding:17px 34px;border-radius:16px;text-decoration:none;font-size:19px;border:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line);margin-left:12px}
+section{padding:78px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(30px,4.4vw,42px);line-height:1.3;margin-bottom:16px}
+.sub{color:var(--mut);margin-bottom:42px;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:30px}
+.card h3{font-size:22px;margin-bottom:12px;color:var(--amber)}
+.card p{color:var(--mut)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}
+.step .n{width:46px;height:46px;border-radius:50%;background:var(--amber);color:#14100a;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:20px}
+.step p{color:var(--mut);font-size:16px}
+.diag{background:var(--panel);border:1px solid var(--amber);border-radius:24px;padding:38px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 30px}
+.chip{background:#0d1728;color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:12px 22px;font-size:17px;cursor:pointer}
+.chip.on{background:var(--amber);color:#14100a;font-weight:800;border-color:var(--amber)}
+.result{background:#0d1728;border:1px dashed var(--amber);border-radius:18px;padding:26px;white-space:pre-wrap;color:var(--fg);min-height:120px}
+.price{font-size:30px;font-weight:800;color:var(--amber)}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 26px;margin-bottom:14px}
+.faq summary{font-weight:700;cursor:pointer;font-size:19px}
+.faq p{color:var(--mut);margin-top:12px}
+footer{padding:52px 0;border-top:1px solid var(--line);color:var(--mut);font-size:16px}
+a.case{color:var(--amber);font-weight:700;text-decoration:none}
+@media(max-width:640px){nav{display:none}.btn.ghost{margin-left:0;margin-top:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">IJ<span>컴퍼니</span></div>
+<nav><a href="#diag">1분 진단</a><a href="#service">서비스</a><a href="#case">제작 사례</a><a href="#faq">자주 묻는 질문</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+<p class="kicker">현장 출신 사장님이 만드는</p>
+<h1>전화 한 통 전에<br>손님이 <span class="hl">스스로 정리</span>합니다</h1>
+<p class="lead">소개만 있는 홈페이지가 아닙니다. 손님이 고르고, 계산하고, 문의 문구까지 정리해서 전화하는 웹사이트를 만듭니다. 업종은 달라도 사장님의 고민은 같습니다.</p>
+<a class="btn" href="#diag">내 업체 1분 진단하기</a><a class="btn ghost" href="#case">제작 사례 보기</a>
+</div></div>
+
+<section><div class="wrap">
+<h2>손님은 전화 전에 이미 결정합니다</h2>
+<p class="sub">검색에서 전화까지, 한 곳이라도 막히면 옆 가게로 갑니다.</p>
+<div class="steps">
+<div class="step"><div class="n">1</div><b>검색</b><p>네이버에서 업체를 찾습니다</p></div>
+<div class="step"><div class="n">2</div><b>플레이스</b><p>사진과 후기로 첫 판단</p></div>
+<div class="step"><div class="n">3</div><b>블로그</b><p>가격과 과정을 확인</p></div>
+<div class="step"><div class="n">4</div><b>웹사이트</b><p>고르고 계산해 봅니다</p></div>
+<div class="step"><div class="n">5</div><b>전화·문의</b><p>정리된 문구로 연락</p></div>
+</div></div></section>
+
+<section id="diag"><div class="wrap">
+<h2>내 업체는 어디서 막혀 있을까요?</h2>
+<p class="sub">업종과 지금 상태를 고르면, 필요한 구성과 상담 문구가 바로 만들어집니다.</p>
+<div class="diag">
+<b>1. 사장님 업종은요?</b>
+<div class="chips" id="biz">
+<button class="chip">음식점·카페</button><button class="chip">미용·뷰티</button><button class="chip">학원·교육</button><button class="chip">제조·유통</button><button class="chip">건설·철거</button><button class="chip">서비스업</button><button class="chip">온라인 판매</button><button class="chip">기타 자영업</button>
+</div>
+<b>2. 지금 상태는요?</b>
+<div class="chips" id="state">
+<button class="chip">홈페이지가 없습니다</button><button class="chip">있는데 전화가 안 옵니다</button><button class="chip">플레이스·블로그가 약합니다</button><button class="chip">광고만 돌리고 있습니다</button>
+</div>
+<div class="result" id="out">업종과 상태를 고르면 상담 문구가 여기에 만들어집니다.</div>
+<p style="margin-top:20px"><button class="btn" id="copy">상담 문구 복사하기</button></p>
+</div></div></section>
+
+<section id="service"><div class="wrap">
+<h2>무엇을 해드리나요?</h2>
+<p class="sub">제작에서 끝나지 않고, 문의가 오는 구조를 운영까지 함께 봅니다.</p>
+<div class="grid">
+<div class="card"><h3>문의형 웹사이트 제작</h3><p>계산기·선택 도구로 손님이 고르면 문의 문구가 정리되는 웹사이트. 제작비는 상담 후 정확히 견적드립니다.</p></div>
+<div class="card"><h3>네이버 플레이스 운영</h3><p>사진·후기·소식·가격 정보까지, 손님이 전화 전에 보는 것부터 챙깁니다.</p></div>
+<div class="card"><h3>블로그·인스타그램 운영</h3><p>손님 검색어에 맞는 제목과 꾸준한 게시로 검색에서 보이는 길을 만듭니다.</p></div>
+<div class="card"><h3>월 운영 관리</h3><p class="price">월 20~30만 원 수준</p><p>플레이스·블로그·인스타그램 운영을 한 번에 관리합니다. 범위는 상담에서 정합니다.</p></div>
+</div></div></section>
+
+<section id="case"><div class="wrap">
+<h2>실제 제작 사례</h2>
+<p class="sub">사례는 원리를 보여주는 증거입니다. 업종이 달라도 구조는 같습니다.</p>
+<div class="grid">
+<div class="card"><h3>동명기업</h3><p>후레싱·행거도어·판넬 부자재. 품목을 눈으로 고르고, 건물 크기를 움직이면 자리별 길이가 계산되어 문의 문구가 완성됩니다.</p><p style="margin-top:16px"><a class="case" href="https://korahnchild-cmd.github.io/dm/" target="_blank" rel="noopener">사이트 보기 →</a></p></div>
+<div class="card"><h3>승남건설</h3><p>대구 달성군 철거. 건물 크기로 신고·허가를 가늠하고, 지원금 계산과 서류 목록, 다음 공사 날짜에서 거꾸로 일정까지 정리됩니다.</p><p style="margin-top:16px"><a class="case" href="https://korahnchild-cmd.github.io/seungnam/" target="_blank" rel="noopener">사이트 보기 →</a></p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>현장 출신 사장님이 만듭니다</h2>
+<p class="sub">제조업 현장에서 설계와 승인·양산을 관리했고, 기획·촬영 회사를 운영했으며, 지금도 자영업을 하고 있습니다. 사장님 마음을 아는 제작자가 업종을 이해하고 만듭니다.</p>
+<div class="grid">
+<div class="card"><h3>특허 출원 9건</h3><p>현장에서 문제를 도구로 풀어온 경험</p></div>
+<div class="card"><h3>AI 자격증 2종 1급</h3><p>AI마케팅활용전문가·인공지능전문가</p></div>
+<div class="card"><h3>직접 만든 AI 서비스 13개</h3><p>계산·선택·전자계약 도구 제작 경험</p></div>
+</div></div></section>
+
+<section id="faq"><div class="wrap">
+<h2>자주 묻는 질문</h2>
+<div class="faq">
+<details><summary>제작비는 얼마인가요?</summary><p>업종과 필요한 도구에 따라 다릅니다. 상담에서 필요한 구성을 정한 뒤 정확히 견적드립니다. 싼 견적보다 전화 한 통이 중요하다고 생각합니다.</p></details>
+<details><summary>운영 관리는 무엇을 하나요?</summary><p>네이버 플레이스, 블로그, 인스타그램 운영을 월 20~30만 원 수준으로 관리합니다. 게시 범위와 수정 범위는 상담에서 정합니다.</p></details>
+<details><summary>어떤 업종이 가능한가요?</summary><p>음식점·카페, 미용, 학원, 제조·유통, 건설·철거, 서비스업, 온라인 판매까지 자영업 전반이 가능합니다. 대구·경북 사장님들과 먼저 시작합니다.</p></details>
+<details><summary>상담은 어떻게 하나요?</summary><p>위 1분 진단에서 상담 문구를 만들어 인스타그램 @ijcompany.kr 로 보내주세요. 업종과 상태를 알면 상담이 짧고 정확해집니다.</p></details>
+</div></div></section>
+
+<footer><div class="wrap">IJ컴퍼니 · 문의 오는 웹사이트<br>인스타그램 @ijcompany.kr · 대구·경북 자영업 사장님과 함께합니다</div></footer>
+
+<script>
+let biz="",state="";
+function pick(id,setter){document.querySelectorAll("#"+id+" .chip").forEach(c=>c.onclick=()=>{
+document.querySelectorAll("#"+id+" .chip").forEach(x=>x.classList.remove("on"));
+c.classList.add("on");setter(c.textContent);render();});}
+pick("biz",v=>biz=v);pick("state",v=>state=v);
+const need={"홈페이지가 없습니다":"문의형 웹사이트 제작부터","있는데 전화가 안 옵니다":"문의 구조 점검과 도구 추가부터","플레이스·블로그가 약합니다":"플레이스·블로그 운영부터","광고만 돌리고 있습니다":"받는 구조 점검부터"};
+function render(){const out=document.getElementById("out");
+if(!biz||!state){out.textContent="업종과 상태를 모두 고르면 상담 문구가 만들어집니다.";return;}
+out.textContent=`안녕하세요. ${biz} 사장님입니다.\n지금 상태는 "${state}"입니다.\n${need[state]} 상담받고 싶습니다.`;}
+document.getElementById("copy").onclick=async()=>{
+const t=document.getElementById("out").textContent;
+try{await navigator.clipboard.writeText(t);alert("상담 문구가 복사됐습니다. 인스타그램 @ijcompany.kr 로 보내주세요.");}
+catch(e){alert(t);}};
+</script>
+</body>
+</html>
