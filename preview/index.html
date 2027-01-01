@@ -689,6 +689,19 @@ footer{background:var(--bg)}
   .shop-tags span{font-size:12px;padding:5px 9px}
 }
 </style>
+<style>
+/* 19:00 검수 반영: 카드 잘림, 가게 위치, 이름표 위치 */
+.hero-video{object-position:92% center}
+.shop-tags .tag-search{right:auto;left:42%;top:25%}
+.shop-tags .tag-place{left:5%;bottom:9%}
+.shop-tags .tag-web{left:20%;top:54%}
+.shop-tags .tag-call{right:auto;left:55%;top:64%}
+@media(max-width:760px){
+  .hero-video{object-position:50% 16%}
+  .hero-stage[data-scene]{--cam-s:1}
+  .scene-panel{zoom:.7}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#top">본문으로 건너뛰기</a>
