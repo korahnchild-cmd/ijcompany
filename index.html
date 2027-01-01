@@ -655,6 +655,52 @@ footer{background:var(--bg)}
   .mobile-call small{font-weight:800;font-size:15.5px;opacity:.85}
 }
 </style>
+
+<style>
+/* 18:50 검수 반영: 영상 첫 화면 */
+.hero-bg{opacity:.32}
+.hero-stage{border-radius:22px;overflow:hidden;background:#0a172b;box-shadow:0 30px 70px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.18)}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% center;z-index:0}
+.stage-tilt{z-index:2}
+.shop-tags{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;transition:opacity .6s}
+.shop-tags span{position:absolute;padding:6px 12px;border-radius:999px;background:rgba(5,12,24,.82);border:1.5px solid rgba(251,191,36,.85);color:#fcd34d;font-weight:850;font-size:13.5px;box-shadow:0 8px 22px rgba(0,0,0,.45)}
+.shop-tags .tag-search{right:16%;top:9%}
+.shop-tags .tag-place{left:8%;bottom:14%}
+.shop-tags .tag-web{left:44%;top:38%}
+.shop-tags .tag-call{right:7%;top:56%}
+/* 영상 재생 중: 카드·점선·이름표 숨김, 제목·버튼은 그대로 */
+.hero.playing .scene-panel,.hero.playing .stage-path,.hero.playing .path-dot,.hero.playing .stage-particles,.hero.playing .shop-tags{opacity:0!important;visibility:hidden!important}
+/* 전체 장면: 카드 없이 가게 전체 + 작은 이름표만 */
+.hero:not(.playing) .hero-stage[data-scene="0"] .scene-panel,.hero:not(.playing) .hero-stage[data-scene="0"] .stage-path,.hero:not(.playing) .hero-stage[data-scene="0"] .path-dot{opacity:0!important;visibility:hidden!important}
+.hero:not(.playing) .hero-stage[data-scene="0"] .shop-tags{opacity:1}
+/* 개별 장면: 카드 한 장만, 작게, 가게 절반 이상 보이게 */
+.hero-stage[data-scene="1"],.hero-stage[data-scene="2"],.hero-stage[data-scene="3"],.hero-stage[data-scene="4"]{--cam-s:1.12}
+.scene-panel{width:42%!important}
+.sp-search{left:2%;top:2%}.sp-place{right:2%;top:4%}.sp-web{left:2%;bottom:8%}.sp-call{right:2%;bottom:4%}
+@media(max-width:760px){
+  .hero{min-height:0}
+  .hero-in{display:flex;flex-direction:column;gap:22px;padding:40px 18px 36px}
+  .hero-copy{order:1}.hero-stage{order:2}.hero-cam{order:3}
+  .hero-bubble{display:none}
+  .hero-stage{aspect-ratio:16/10;width:100%}
+  .hero-video{object-position:50% 16%}
+  .scene-panel{width:56%!important}
+  .shop-tags span{font-size:12px;padding:5px 9px}
+}
+</style>
+<style>
+/* 19:00 검수 반영: 카드 잘림, 가게 위치, 이름표 위치 */
+.hero-video{object-position:92% center}
+.shop-tags .tag-search{right:auto;left:42%;top:25%}
+.shop-tags .tag-place{left:5%;bottom:9%}
+.shop-tags .tag-web{left:20%;top:54%}
+.shop-tags .tag-call{right:auto;left:55%;top:64%}
+@media(max-width:760px){
+  .hero-video{object-position:50% 16%}
+  .hero-stage[data-scene]{--cam-s:1}
+  .scene-panel{zoom:.7}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#top">본문으로 건너뛰기</a>
@@ -696,6 +742,11 @@ footer{background:var(--bg)}
 
     <div class="hero-stage" id="heroStage" data-scene="0" role="img"
       aria-label="검색 결과, 플레이스, 웹사이트, 전화 문의 화면이 차례로 조립되어 하나의 흐름으로 이어지는 장면">
+      <video class="hero-video" id="heroVideo" muted playsinline preload="metadata" poster="hero-first.jpg" aria-hidden="true">
+        <source media="(max-width:760px)" src="hero-mobile.mp4" type="video/mp4">
+        <source src="hero-pc.mp4" type="video/mp4">
+      </video>
+      <div class="shop-tags" aria-hidden="true"><span class="tag-search">검색</span><span class="tag-place">플레이스</span><span class="tag-web">웹사이트</span><span class="tag-call">전화 문의</span></div>
       <div class="stage-tilt" id="stageTilt" aria-hidden="true">
         <div class="stage-world">
           <div class="stage-particles">
@@ -1107,10 +1158,10 @@ footer{background:var(--bg)}
     <div class="career-top">
       <div class="rv">
         <span class="eyebrow">기획력의 증거 · 대표 김성훈</span>
-        <h2>백화점 광고를 맡았던<br>기획력이 바탕입니다</h2>
-        <p class="lead">2011년부터 2018년까지 현대백화점 대구점의 광고를 맡았습니다.</p>
+        <h2>백화점 광고와 웹사이트를 만든<br>기획력이 바탕입니다</h2>
+        <p class="lead">2011년부터 2018년까지 현대백화점 대구점의 광고를 맡으며, 백화점 행사 모바일 사이트와 웹사이트 제작, 홍보, 관리까지 했습니다.</p>
         <div class="numbers">
-          <div class="num"><div class="n-val"><span data-count="11">11</span><small>년</small></div><div class="n-label">광고·촬영·편집디자인 운영</div></div>
+          <div class="num"><div class="n-val"><span data-count="11">11</span><small>년</small></div><div class="n-label">광고·촬영·편집디자인·웹사이트 제작</div></div>
           <div class="num"><div class="n-val"><span data-count="5">5</span><small>명</small></div><div class="n-label">법인 직원 최대</div></div>
           <div class="num"><div class="n-val"><span data-count="12">12</span><small>곳</small></div><div class="n-label">함께 일한 기업·대학·기관</div></div>
         </div>
@@ -1287,6 +1338,7 @@ footer{background:var(--bg)}
   }
   camBtns.forEach(function(b){
     b.addEventListener("click", function(){
+      if (window.__finishHeroVideo) window.__finishHeroVideo();
       camUserHold = true; stopTour();
       setScene(Number(b.getAttribute("data-scene-btn")));
       /* 한참 손을 떼면 자동 투어가 다시 이어짐 */
@@ -1299,7 +1351,32 @@ footer{background:var(--bg)}
     }, {threshold:.15}).observe(heroStage);
   }
   setScene(0);
-  scheduleTour(2600); /* 조립이 끝나자마자 장면을 차례로 보여줌 */
+  /* 영상: 빈 터에서 조립, 끝나면 2초 가게 전체를 보여 준 뒤 자동 진행 */
+  var heroEl = document.querySelector(".hero");
+  var heroVideo = document.getElementById("heroVideo");
+  var videoDone = false;
+  function finishVideo(){
+    if (videoDone) return; videoDone = true;
+    if (heroVideo) { try{ heroVideo.pause(); if (heroVideo.duration) heroVideo.currentTime = heroVideo.duration; }catch(e){} }
+    if (heroEl) heroEl.classList.remove("playing");
+    setScene(0);
+    scheduleTour(2000);
+  }
+  window.__finishHeroVideo = finishVideo;
+  if (heroVideo && heroEl) {
+    heroEl.classList.add("playing");
+    heroVideo.addEventListener("ended", finishVideo);
+    heroVideo.addEventListener("error", function(){ heroVideo.poster = window.innerWidth<=760 ? "hero-mobile-still.jpg" : "hero-still.jpg"; finishVideo(); }, true);
+    var startVideo = function(){
+      var p = heroVideo.play();
+      if (p && p.catch) p.catch(function(){ heroVideo.poster = window.innerWidth<=760 ? "hero-mobile-still.jpg" : "hero-still.jpg"; finishVideo(); });
+    };
+    if ("IntersectionObserver" in window) {
+      var vio = new IntersectionObserver(function(es){ if (es[0].isIntersecting) { vio.disconnect(); startVideo(); } }, {threshold:.25});
+      vio.observe(heroVideo);
+    } else startVideo();
+    setTimeout(function(){ if (!videoDone && heroVideo.paused && heroVideo.currentTime===0) { /* 재생 막힘 */ } }, 1500);
+  } else scheduleTour(2600);
 
   /* 빛 점이 연결선을 따라 흐름 */
   var stagePath = document.getElementById("stagePath");
@@ -1637,6 +1714,9 @@ footer{background:var(--bg)}
       motionToggle.textContent = reduced ? "움직임 꺼짐" : "움직임 켜짐";
       if (reduced) {
         stopTour();
+        var hv=document.getElementById("heroVideo");
+        if (hv) { hv.pause(); hv.removeAttribute("src"); hv.poster = window.innerWidth<=760 ? "hero-mobile-still.jpg" : "hero-still.jpg"; hv.load(); }
+        var he=document.querySelector(".hero"); if (he) he.classList.remove("playing");
         setScene(0);
         if (stageTilt) stageTilt.style.transform = "";
         if (heroBgWrap) heroBgWrap.style.transform = "";
